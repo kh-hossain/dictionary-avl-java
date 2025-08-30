@@ -1,0 +1,10 @@
+# Build outputs
+/out/
+*.class
+
+# OS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
